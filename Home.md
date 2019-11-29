@@ -1,0 +1,2 @@
+Welcome to the deadhunter101 wiki! 
+hello deadhunter101 is the best thing you will see,hear,smell,lick and touch..... sorry that was creepy lets start over deadhunter101 is the best and better than anyone you,ll know. 
